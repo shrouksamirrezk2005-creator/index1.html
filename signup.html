@@ -1,0 +1,307 @@
+<html>
+
+<head>
+
+    <title> Sign Up </title>
+
+    
+ <script>
+         function creatAlert() {
+          alert("Account Created Successfully✅");
+         }
+        </script>
+
+    <style>
+
+
+
+    body{
+
+        background-color: rgb(154, 153, 153);
+
+         font-family: sans-serif;
+
+         box-sizing: border-box;
+
+         height: 100vh;
+
+         margin: 0;
+
+         background-image: url("photo.jpg");
+
+        background-size: cover;
+
+         background-position: center;
+
+        backdrop-filter: blur(4.9px);
+
+        transform: scale(1.02);
+
+         justify-content: center;
+
+         align-items: center;
+
+         display: flex; 
+
+    }
+
+
+
+    #logup{
+
+   
+    width: 350px;
+
+    padding: 20px;
+
+    }
+
+
+
+    input[type=text],
+
+    input[type=Password],
+
+    input[type=tel] {
+
+     margin: 10px 0px;
+
+     width: 100%;
+
+     height: 30px;
+
+     background-color: white;
+
+     border-radius: 5px;
+
+
+
+    }
+
+     
+
+    input[type=Button]{
+
+      margin: 20px auto 0px; 
+
+      height: 40px;
+
+      display: block;
+
+     background-color: rgb(117, 68, 3);
+
+     font-weight: bold;
+
+      font-size: large;
+
+      border-radius: 5px;
+
+      padding: 10px 20px ;
+
+      color: aliceblue;
+
+      cursor: pointer;
+
+      transition:transform 0.2s ease, color 0.2s ease ;
+
+      }
+
+
+
+    input[type=Button]:hover{
+
+     transform: scale(1.1);
+
+     box-shadow: 0 5px rgba(0, 0, 0, .2);
+
+
+
+      }
+
+
+
+    
+
+
+
+    label{
+
+     font-weight: bold;
+
+     font-size: 23px;
+
+     color:black;
+
+     display: block;
+
+
+
+
+
+
+
+    }
+
+
+
+    h2{
+
+     font-size: xx-large;
+
+     text-align: center;
+
+     color:black;
+
+    }
+
+
+
+#back-arrow{
+
+    position: fixed;
+
+    top:  50px;
+
+    left: 350px;
+
+    font-size: 36px;
+
+    color:white ; 
+
+    font-weight: bold;
+
+    z-index: 100;
+
+    user-select: none;
+
+    cursor: pointer;
+
+    transition:transform 0.2s ease, color 0.2s ease ;
+
+}
+
+
+
+#back-arrow:hover{
+
+transform: scale(1.3);
+
+color: rgb(9, 9, 8);
+
+
+
+}
+
+
+
+
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+
+
+
+
+
+<div id="Sign Up">
+
+
+
+<div id="back-arrow" onclick="window.location.href='index1.html'"> &#x2190 </div>
+
+
+
+<h2> Create Account </h2><br>
+
+
+
+<form>
+
+<label> Userame </label>
+
+<input type="text"placeholder="Enter Your Name">
+
+
+
+<label>Email</label>
+
+<input type="text" placeholder="Enter Your Email">
+
+
+
+<label>Phone Number</label>
+
+<input type="tel" placeholder="Enter Your Phone Number">
+
+
+
+<label>Password</label>
+
+<input type="Password" placeholder="Enter Your Password">
+
+
+
+<label>Confirm Password</label>
+
+<input type="Password" placeholder="Confirm Your Password">
+
+
+
+<input type="Button" value="Create Account" onclick="creatAlert()">
+
+
+
+</form>
+
+</div>
+
+
+
+<script>
+
+
+
+const createBtn = document.querySelector('input[type=Button]');
+
+
+
+createBtn.addEventListener('click', function() {
+
+    const name = document.querySelector('input[placeholder="Enter Your Name"]').value;
+
+    const email = document.querySelector('input[placeholder="Enter Your Email"]').value;
+
+    const Phone = document.querySelector('input[placeholder="Enter Your Phone Number"]').value;
+
+    const Password = document.querySelector('input[placeholder="Enter Your Password"]').value;
+
+    const confirmPassword= document.querySelector('input[placeholder="Confirm Your Password"]').value;
+
+
+
+   /* if(name === ""  email === ""  Phone === ""  Password === ""  confirmPassword ==="" ) {
+
+        alert("Please Fill In All Required Fields!");
+
+    } else {
+
+        alert("Account Created Successfully✅");
+
+    }
+
+});*/
+
+
+
+</script>
+
+</body>
+
+</html>

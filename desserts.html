@@ -1,0 +1,220 @@
+<html>
+
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background: gray;
+        }
+
+        h2 {
+            background:  #C89F7D;
+            padding: 15px;
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            padding: 25px;
+            background-color: gray;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: darkgray;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card-content h3 {
+            font-size: 27px;
+            font-weight: bold;
+            padding: 3px;
+        }
+
+        .card-content p {
+            padding: 8px;
+            font-size: 18px;
+            opacity: .8;
+        }
+
+        .price {
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .btn-order {
+            background:  #C89F7D;
+            color: rgb(0, 0, 0);
+            padding: 10px 12px;
+            margin-top: 10px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .btn-order:hover {
+            transform: scale(1.07);
+            box-shadow: 0 6px 15px black rgba(0, 0, 0, 0.2);
+            background-color: #ad896c;
+        }
+         .back a {
+        background-color: #C89F7D;
+        border: 2px solid white;
+        border-color:  #C89F7D;
+        padding: 5px 12px;
+        border-radius: 7px;
+        font-size: 20px;
+        text-decoration: none;
+        color: black;
+        display: block;
+    }
+    </style>
+</head>
+
+<body>
+
+    <h2>
+        Desserts Menu
+    </h2>
+
+    <div class="container">
+
+        <!-- 1 -->
+        <div class="card">
+            <img src="choclatecake.jpg" alt="">
+            <div class="card-content">
+                <h3>Chocolate Cake</h3>
+                <p>Rich chocolate layered cake with fresh cream.</p>
+                <p class="price">155 EGP</p>
+                <button class="btn-order" onclick="order('Chocolate Cake')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+            <img src="cheesecake.jpg" alt="">
+            <div class="card-content">
+                <h3>Strawberry Cheesecake</h3>
+                <p>Creamy cheesecake topped with strawberries.</p>
+                <p class="price">130 EGP</p>
+                <button class="btn-order" onclick="order('Strawberry Cheesecake')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+            <img src="nutellacrap.avif" alt="">
+            <div class="card-content">
+                <h3>Nutella Crepe</h3>
+                <p>Soft crepe filled with Nutella and nuts.</p>
+                <p class="price">90 EGP</p>
+                <button class="btn-order" onclick="order('Nutella Crepe')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+            <img src="redvelvet cupcake.jpg" alt="">
+            <div class="card-content">
+                <h3>Red Velvet Cupcake</h3>
+                <p>Soft cupcake with cream cheese frosting.</p>
+                <p class="price">50 EGP</p>
+                <button class="btn-order" onclick="order('Red Velvet Cupcake')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+            <img src="icecream.jpg" alt="">
+            <div class="card-content">
+                <h3>Ice Cream </h3>
+                <p>Vanilla ice cream with chocolate syrup.</p>
+                <p class="price">40 EGP</p>
+                <button class="btn-order" onclick="order('Ice Cream')">Order Now</button>
+            </div>
+        </div>
+        <!-- 6 -->
+        <div class="card">
+            <img src="choclatedonuts.jpg" alt="">
+            <div class="card-content">
+                <h3>Chocolate Donut</h3>
+                <p>Fresh donut dipped in rich chocolate glaze.</p>
+                <p class="price">60 EGP</p>
+                <button class="btn-order" onclick="order('Chocolate Donut')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="card">
+            <img src="brownies.jpg" alt="">
+            <div class="card-content">
+                <h3>Brownies</h3>
+                <p>Soft fudgy brownies with melted chocolate.</p>
+                <p class="price">70 EGP</p>
+                <button class="btn-order" onclick="order('Brownies')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+            <img src="fruittart.jpg" alt="">
+            <div class="card-content">
+                <h3>Fruit Tart</h3>
+                <p>Crispy tart filled with cream & fresh fruits.</p>
+                <p class="price">200 EGP</p>
+                <button class="btn-order" onclick="order('Fruit Tart')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="card">
+            <img src="cinamon.jpg" alt="">
+            <div class="card-content">
+                <h3>Cinnamon Rolls</h3>
+                <p>Warm cinnamon rolls topped with sweet glaze</p>
+                <p class="price">120 EGP</p>
+                <button class="btn-order" onclick="order('Cinnamon Rolls')">Order Now</button>
+            </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="card">
+            <img src="lotuspancakes.jpg" alt="">
+            <div class="card-content">
+                <h3>Lotus Pancakes</h3>
+                <p>Fluffy pancakes topped with Lotus sauce.</p>
+                <p class="price">100 EGP</p>
+                <button class="btn-order" onclick="order('Lotus Pancakes')">Order Now</button>
+            </div>
+        </div>
+        <div class="back"><a href="index1.html" id="back">Back </a></div>
+    </div>
+    <script> function order(itemName) { alert(itemName + " added to your order!"); } </script>
+
+</body>
+
+</html>

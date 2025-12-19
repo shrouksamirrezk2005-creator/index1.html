@@ -1,0 +1,348 @@
+<html>
+    <head>
+        <script>
+         function orderAlert() {
+          alert("Your order has been added!");
+         }
+        </script>
+        
+<style>
+    
+    body{
+      background-color:gray;
+      font-family: "Arial", sans-serif;
+      padding: 0;
+      margin: 0;
+      color: #333;
+      text-align: left;
+        }
+
+
+    
+    .header{
+
+   background-color: rgb(174, 174, 174);
+   display: flex;
+   justify-content:space-between;
+   align-items: center;
+   padding: 25px 3%;
+   box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+
+
+    }
+.logo{
+
+font-size: 28px;
+font-weight: bold;
+color:   #6B493D;
+
+}
+.nav ul{
+ list-style: none;
+ display: flex;
+ align-items: center;
+margin: 0;
+padding: 0;
+
+}
+.nav ul li a{
+    
+text-decoration: none;
+margin: 0 20px;
+color: inherit;
+font-weight: bold;
+font-size: 20px;
+
+
+}
+.button{
+
+background-color:  #6B493D;
+color: white;
+margin-right: 10px; 
+border: none;
+padding: 10px 15px;
+border-radius: 5px;
+transition: background-color 0.3s;
+cursor: pointer;
+
+
+}
+ .button:hover {
+            background-color: #5d3832;
+        }
+
+
+.order{
+
+background-color: #C89F7D;
+     color: #4A2D28;
+     font-weight: bold;
+        }
+        
+        
+ .buttons{
+display: flex;
+gap: 10px;
+
+
+ }       
+.wall{
+width: 65%;
+height:70%;
+border-radius: 15px;
+display: block;
+margin: 1px auto;
+
+}
+.product{
+
+display:flex;
+justify-content: center;
+padding: 20px 5%;
+gap: 20px;
+flex-wrap: wrap;
+
+}
+.product-card{
+    width: 250px;
+    height: 240px;
+   border-radius: 15px;
+   box-shadow: 0px 15px 10px rgba(0, 0, 0, 0.2);
+   transition: transform 0.3s;
+   position: relative;
+   
+   overflow: hidden;
+
+}
+.product-card:hover{
+    transform: translateY(-10px);
+
+}
+.product-image{
+   width: 100%;
+   height: 100%;   
+   object-fit: cover;
+}
+.product-info{
+    position: absolute;
+    bottom: 0;
+    top: 0;
+     left: 0;
+     right: 0;
+     background: rgba(0, 0, 0, 0.5);
+     color: white;
+     padding: 15px;
+     text-align: center;
+        }
+.product-info h3{
+
+  margin: 0px 0px 5px 0px;
+
+}
+ .price {
+            background-color: #C89F7D;
+            color: #4A2D28;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        
+        .buy {
+            background-color: #6B493D;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+            display: block;
+            width: 80%;
+            margin: 10px auto 0;
+            transition: background-color 0.3s;
+        }
+ .section-title {
+            padding: 20px 0;
+            text-align: center;
+            font-size: 40px;
+            color: #4A2D28;
+            font-weight: bold;
+        }
+  footer {
+            background-color: #4A2D28;
+            color: white;
+            padding: 20px 3%;
+            display: flex;
+            flex-direction:row;
+            justify-content: space-around;
+            text-align: left;
+        
+        }
+
+        footer h3 {
+            color: #C89F7D;
+            margin-bottom: 8px;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        
+        }
+        footer ul li a{
+            margin-bottom: 8px;
+        
+        }
+        
+        .social-icons a {
+            margin-bottom: 10px;
+            font-size: 24px;
+            
+        }
+        .info {
+
+       margin: 10px;
+       font-size: 20px;
+       
+
+        }
+        
+
+</style>
+        </head>
+    <body>
+<header class="header">
+    
+
+<div class="logo" > The Sweet Corner <div id="todays-date" style="font-size: 16px; margin-top:20px; font-family: Arial;">
+
+</div> </div>
+<nav class="nav">
+<ul>
+<li><a href="index1.html" class="active"> Home</a></li>
+<li><a href="drink.html"> Drinks</a></li>
+<li><a href="desserts.html"> Desserts</a></li>
+</ul>
+</nav>
+<div class="buttons">
+    <button class="button order" >Order Online Now</button>
+    <button class="button" onclick="window.location.href='signup.html'"> Sign Up</button>
+    <button class="button" onclick="window.location.href='signin.html'">Sign In</button>
+</div>
+</header>
+
+        <script>
+            document.getElementById("todays-date").innerHTML= "Today`s Date : " + new Date().toLocaleDateString();
+        </script>
+
+<img src="photo.jpg" class="wall">
+
+
+   <h2 class="section-title"> Our Popular desserts</h2>
+   <div class="product">
+   <div class="product-card">
+   <img src="redvelvet cupcake.jpg" alt="Image Not Found" class="product-image">
+   <div class="product-info">
+   <h3> Red VelvetCupCake </h3>
+    <span class="price">50 EGP</span>
+    <button class="buy"onclick="orderAlert()"> Add To Cart</button>
+    </div>
+    </div>
+
+
+    <div class="product-card">
+        <img src="cinamon.jpg" alt="Image Not Found" class="product-image" >
+        <div class="product-info">
+            <h3> Cinnamon Rolls</h3>
+            <span class="price"> 120 EGP </span>
+            <button class="buy"onclick="orderAlert()"> Add To Cart</button>
+        </div>
+    </div>
+    
+
+ <div class="product-card">
+        <img src="choclatedonuts.jpg" alt="Image Not Found" class="product-image" >
+        <div class="product-info">
+            <h3> Choclate Dount</h3>
+            <span class="price"> 60 EGP</span>
+            <button class="buy"onclick="orderAlert()"> Add To Cart</button>
+        </div>
+    </div>
+
+</div>
+
+   
+
+  <h2 class="section-title"> Our Popular Drinks</h2>
+  <div class="product">
+  <div class="product-card">
+    <img src="orange.jpg" alt="Image Not Found" class="product-image">
+    <div class="product-info">
+    <h3> Orange Juice</h3>
+    <span class="Price">90 EGP</span>
+    <button class="buy" onclick="orderAlert()"> Add To Cart</button>
+</div>
+  </div>
+
+
+<div class="product-card">
+    <img src="darkcoffe.jpg" alt="Image Not Found" class="product-image">
+    <div class="product-info">
+    <h3> Dark Coffe</h3>
+    <span class="Price">50 EGP</span>
+    <button class="buy" onclick="orderAlert()"> Add To Cart</button>
+</div>
+  </div>
+
+
+
+  <div class="product-card">
+    <img src="lemon.jpg" alt="Image Not Found" class="product-image">
+    <div class="product-info">
+    <h3> Lemon Juice</h3>
+    <span class="Price">70 EGP</span>
+    <button class="buy"onclick="orderAlert()"> Add To Cart</button>
+</div>
+  </div>
+
+   </div>
+
+   <footer>
+ <div>
+            <h3> Opening Hours</h3>
+        
+         <li><strong>Monday to Thursday:</strong> 8:00 AM – 12:00 AM</li> 
+            <li><strong>Friday:</strong> 8:00 AM – 1:00 AM</li>
+             <li><strong>Saturday:</strong> 10:00 AM – 1:00 AM</li> 
+             <li><strong>Sunday:</strong> 10:00 AM – 11:00 PM</li> 
+        
+
+
+        </div>
+          <div class="info">
+            <h3> Informations </h3>
+            <ul>
+                <li>About Us</li>
+                <li> Contact Us</li>
+            
+            </ul>
+        </div>
+        <div class="social-icons">
+            <h3>Follow Us</h3>
+            <a href="#">Instagram </a><br>
+            <a href="#">Facebook </a><br>
+            <a href="#">Twitter </a>
+        </div>
+    </footer>
+
+
+
+
+   </footer>
+    </body>
+</html>
+        
+
+    

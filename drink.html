@@ -1,0 +1,217 @@
+<html>
+ <head>
+  <script>
+    function orderAlert(){
+      alert("your order has been added");
+    }
+  </script>
+<style>
+    body{
+         background-color: grey;
+         padding:20px;
+    }
+
+    h2{
+         background-color:#C89F7D;
+         font-size: 32px;
+         text-align: center;
+         padding: 15px;
+         font-weight:bold;
+         letter-spacing: 2px;
+    }
+    .container{
+        background-color: gray;
+        padding: 30px;
+        display:grid;
+        grid-template-columns: repeat(5,1fr);
+        gap: 20px;;
+        justify-content:center;
+    }
+    .element{
+        background-color: darkgray;
+        width: 100%;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+    .element:hover{
+      transform: translateY(-5px);
+    }
+    .image{
+       width: 100%;
+       height: 270px;
+       object-fit: cover;
+    }
+    .title{
+        font-size: 27px;
+        font-weight: bold;
+        padding: 10px;
+    }
+    .info{
+         font-size: 18px;
+         padding: 15px ;
+         opacity: .8;
+         height: 100px;
+    }
+    .check{
+        padding: 15px;
+    }
+    .price{
+       font-size: 23px;
+        padding: 15px ;
+        font-weight: bold; 
+        margin-top: 8px;
+    }
+    .order{
+        background-color: #C89F7D;
+        border: 2px solid #C89F7D;
+        border-color: #C89F7D;
+        padding: 5px 12px;
+        border-radius: 7px;
+    }
+    .order:hover{
+        transform: scale(1.07);
+        box-shadow: 0 6px 15px black rgba(0, 0, 0, 0.2);
+       
+    }
+    #back{
+        background-color: #C89F7D;
+        border: 2px solid white;
+        border-color: #C89F7D;
+        padding: 5px 12px;
+        border-radius: 7px;
+        font-size: 20px;
+        text-decoration: none;
+        color: black;
+        display: block;
+    }
+    
+
+
+</style>
+    </head>
+    <body>
+        <h2><strong>JUICE MENU</strong></h2>
+        <div class="container">
+
+            <div class="element">
+              <img class="image" src="watermellon.jpg" alt="">
+              <div class="title">WaterMelon Juice</div>
+              <div class="info">Cool, sweet, and hydrating — the taste of summer in a glass </div>
+              <div class="check">
+                 <div class="price">70 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+            </div>
+        
+
+         
+            <div class="element">
+              <img class="image" src="mango.jpg" alt="">
+              <div class="title">Mango Juice</div>
+              <div class="info">Rich, creamy, and tropical with a smooth natural sweetness </div>
+              <div class="check">
+                 <div class="price">95 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+            </div>
+
+       
+            <div class="element">
+              <img class="image" src="strawbarry.jpg" alt="">
+              <div class="title">StrawBerry Juice</div>
+              <div class="info">Sweet, fresh, and vibrant — a perfect mood-lifting drink </div>
+              <div class="check">
+                 <div class="price">90 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+            </div>
+
+        
+            <div class="element">
+              <img class="image" src="orange.jpg" alt="">
+              <div class="title">Orange Juice</div>
+              <div class="info">Freshly squeezed and perfectly refreshing with a light citrus kick </div>
+              <div class="check">
+                 <div class="price">90 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+            </div>
+
+       
+        
+            <div class="element">
+                <img class="image" src="lemon.jpg" alt="">
+              <div class="title">Lemon Juice</div>
+              <div class="info">Bright, zesty, and refreshing — instantly wakes you up and cools you down </div>
+              <div class="check">
+                 <div class="price">70 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+            </div>
+
+      
+         
+            <div class="element">
+              <img class="image" src="kiwi.jpg" alt="">
+              <div class="title">Kiwi Juice</div>
+              <div class="info">A bold, tangy flavor packed with freshness and natural energy </div>
+              <div class="check">
+                 <div class="price">100 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+             </div>
+            </div>
+
+      
+         
+            <div class="element">
+              <img class="image" src="coffe.jpg" alt="">
+              <div class="title">Ice Coffe</div>
+              <div class="info"> Refreshing chilled coffee with a smooth, lightly sweet finish</div>
+              <div class="check">
+                 <div class="price">85 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+            </div>
+
+     
+         
+            <div class="element">
+              <img class="image" src="darkcoffe.jpg" alt="">
+              <div class="title">Dark Coffe</div>
+              <div class="info">Strong aroma and deep flavor to start your day energized and focused</div>
+              <div class="check">
+                 <div class="price">50 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+             </div>
+              
+            </div>
+
+
+            <div class="element">
+              <img class="image" src="berry.jpg" alt="">
+              <div class="title"> Berry Juice</div>
+              <div class="info">Sweet, tangy, and bursting with vibrant berry flavors — a fruity delight in every sip</div>
+              <div class="check">
+                 <div class="price">110 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+              
+            </div>
+
+
+            <div class="element">
+              <img class="image" src="PINEAPPLE.jpg" alt="">
+              <div class="title">Pineapple Juice</div>
+              <div class="info">Tropical, tangy, and refreshingly juicy — a sunny, energizing drink that lifts your spirits</div>
+              <div class="check">
+                 <div class="price">150 EGP</div>
+                 <button class="order" onclick="orderAlert()">Order now</button>
+              </div>
+            </div>
+
+
+          <div class="back"><a href="index1.html" id="back">Back</a></div>
+
+         </div>
+    </body>
+</html>
